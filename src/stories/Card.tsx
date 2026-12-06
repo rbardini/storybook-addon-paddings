@@ -1,7 +1,7 @@
 import React, { type ReactNode } from 'react'
 import './card.css'
 
-interface CardProps {
+export interface CardProps {
   children?: ReactNode
 }
 
